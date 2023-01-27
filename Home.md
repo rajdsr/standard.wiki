@@ -1,1 +1,1 @@
-Welcome to the Standard page.
+Welcome all to the Standard page.
