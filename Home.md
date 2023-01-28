@@ -12,7 +12,6 @@ Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/rajdsr/standard/blob/main/amzn_1.jpg)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
