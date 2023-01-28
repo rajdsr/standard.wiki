@@ -16,13 +16,16 @@ Tables in the wiki:
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+        
       </a>
 </div>
 
 ### Heading 3
+
 #### Heading 4
 ##### Heading 5
 ###### Heading 6
+# Table of Contents
+
 
 Welcome all to the Standard page.
